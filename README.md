@@ -1,6 +1,6 @@
 <div align="center">
 
-Hey there, I'm pawrx0.
+Hey there, I'm Parth AKA pawrx0.
 
 I'm currently learning LLMs, Langchain, and Full Stack Development.
 
